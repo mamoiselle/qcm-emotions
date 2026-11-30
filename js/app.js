@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  var VERSION = "1.5.0";
+  var VERSION = "1.5.1";
   var STORE_KEY = "qcm-emoapp-progress-v1";
   var PREF_KEY = "qcm-emoapp-prefs-v1";
   var CODE_PREFIX = "QCMEA1:";
@@ -425,7 +425,7 @@
      - « Toutes les réponses sont correctes », « Tout est faux », « Aucune… » restent en dernier ;
        les autres options sont mélangées. */
   var LETTER_REF = /\b[A-E]\s*(et|ou|,)\s*[A-E]\b|\b(réponses?|options?|propositions?)\s+[A-E]\b/i;
-  var META_OPTION = /^\s*(toutes? les (réponses|propositions)|tout est (faux|vrai|juste)|aucune (des|de ces) (réponses|propositions)|aucune réponse)/i;
+  var META_OPTION = /^\s*(toutes? (les|ces) (réponses|propositions)|tout est (faux|vrai|juste)|aucune (des|de ces) (réponses|propositions)|aucune réponse)/i;
 
   function optionOrder(q) {
     var idx = range(q.options.length);
