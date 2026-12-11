@@ -1,7 +1,7 @@
 // Liste des fichiers de données, dans l'ordre de chargement.
 // lessons.js : séances du cours et rattachement des questions des semaines 1 à 4.
 // figures.js : figures redessinées (graphiques du cours) et questions associées.
-// Chaque semaine : ajouter une ligne, par exemple   "week-11.js",
+// Chaque semaine : ajouter une ligne, par exemple   "week-12.js",
 // Les questions sont réparties entre les onglets QCM 1 et QCM 2 selon leur séance (lessons.js).
 window.QCM_MANIFEST = [
   "lessons.js",
@@ -15,4 +15,5 @@ window.QCM_MANIFEST = [
   "week-08.js",
   "week-09.js",
   "week-10.js",
+  "week-11.js",
 ];
