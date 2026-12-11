@@ -21,7 +21,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 29-31",
     status: "ok",
-    note: "Pas de clé proposée. Posée deux fois à l'identique dans la liste : fusionnée. Même contenu que w09-q06, présentée autrement (ici une seule réponse, « Toutes »)."
+    nuance: "Même contenu que w09-q06 sous une autre forme. À l'examen, regarder s'il existe une option « Toutes ces réponses » : si oui, c'est elle ; sinon, cocher les trois stratégies.",
+    note: "Pas de clé proposée. Posée deux fois à l'identique dans la liste : fusionnée."
   },
   {
     id: "w09-q02",
@@ -45,6 +46,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 15 et 19",
     status: "ok",
+    nuance: "Trois délais à ne pas confondre : moins de 120 ms = effets précoces et automatiques de l'attention émotionnelle (EEG) ; 250 ms = biais précoce des anxieux vers la menace ; 500 ms = biais tardif vers les signaux de sécurité.",
     note: "Pas de clé proposée."
   },
   {
@@ -69,6 +71,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 21",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée."
   },
   {
@@ -93,6 +96,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 31 et 36",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (B) confirmée."
   },
   {
@@ -117,6 +121,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 23-25",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (B) confirmée."
   },
   {
@@ -139,7 +144,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 29-31",
     status: "ok",
-    note: "Réponse proposée (A, B, C) confirmée. Même contenu que w09-q01."
+    nuance: "Même contenu que w09-q01 sous une autre forme. Ici, pas d'option « Toutes ces réponses » : il faut cocher les trois stratégies.",
+    note: "Réponse proposée (A, B, C) confirmée."
   },
   {
     id: "w09-q07",
@@ -163,6 +169,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 16 et 25",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée."
   },
   {
@@ -189,6 +196,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 26",
     status: "ok",
+    nuance: "Deux attentes de contrôle proches : attente de contrôle de l'action = « je suis capable de bien me préparer » ; attente action-résultat = « cette préparation m'aidera à réussir ». L'option A décrit la première.",
     note: "Réponse proposée (C) confirmée."
   },
   {
@@ -213,6 +221,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 7 et 21",
     status: "ok",
+    nuance: "Retenir les quatre cases du tableau : agréables fortes (joie, espoir, fierté) = effets positifs ; agréables faibles (soulagement, relaxation) = variables, typiquement positifs ; désagréables fortes (colère, anxiété) = variables, typiquement négatifs ; désagréables faibles (ennui, désespoir) = négatifs. « Systématiquement » et « toujours » sont des pièges.",
     note: "Réponse proposée (C) confirmée."
   },
   {
@@ -236,6 +245,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 24 et 27",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (B et D) confirmée."
   },
   {
@@ -260,6 +270,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 19-20 et 22",
     status: "ok",
+    nuance: "Émotions liées à l'activité (pendant : plaisir, colère, ennui, frustration) ≠ émotions liées au résultat (avant ou après : espoir, fierté, honte...). Les options qui contiennent la fierté ou la honte sont fausses pour cette raison.",
     note: "Réponse proposée (B) confirmée. Libellé : « liées à l'activité émotionnelle » simplifié en « liées à l'activité » (activity emotions)."
   },
   {
@@ -283,7 +294,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 17-18",
     status: "ok",
-    note: "Réponse proposée (B et C) confirmée. Le tableau de la diapo 17 ne montre que 5 échelles (plaisir, fierté, anxiété, désespoir, honte), mais le texte de la diapo 18 liste aussi la colère et l'ennui. Orthographe corrigée (« Perkun »)."
+    nuance: "B et C disent la même chose : il faut cocher les deux. Le tableau de la diapo 17 ne montre que 5 échelles (sans colère ni ennui), mais le texte de la diapo 18 cite bien les 5 émotions négatives de l'option C.",
+    note: "Réponse proposée (B et C) confirmée. Orthographe corrigée (« Perkun »)."
   },
   {
     id: "w09-q13",
@@ -305,6 +317,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 24-25 et 27",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (B) confirmée."
   },
   {
@@ -329,7 +342,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 13",
     status: "ok",
-    note: "Réponse proposée (B) confirmée. Ne pas confondre avec 25-40 %, la part de la population qui manifeste de l'anxiété aux tests (Zeidner)."
+    nuance: "Chiffres à ne pas confondre : 32-58 % = part du temps en classe passée à s'ennuyer (Goetz & Hall) ; 25-40 % = part de la population anxieuse aux tests (Zeidner).",
+    note: "Réponse proposée (B) confirmée."
   },
   {
     id: "w09-q15",
@@ -351,6 +365,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 38",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (1) confirmée. Orthographe corrigée (« quelle type », « Mémoire corporel »)."
   },
   {
@@ -375,6 +390,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 11",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée."
   },
   {
@@ -396,7 +412,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 33-35",
     status: "ok",
-    note: "Réponse proposée (A et B) confirmée. Nuance pour B : le stress autour de l'encodage aide surtout pour le matériel émotionnel ou lié au facteur de stress, et entrave l'encodage du matériel non lié (diapo 34). « Actualisation » traduit « Updating » sur la frise. Orthographe corrigée (« une de ces trois moments »)."
+    nuance: "Moments de la frise (Vogel & Schwabe) : effet positif juste avant, pendant et juste après l'encodage ; effet négatif bien avant l'apprentissage, juste avant la récupération et juste avant l'actualisation (« Updating »). Nuance sur B : le bénéfice vaut surtout pour le matériel émotionnel ou lié au stress ; le matériel non lié est moins bien encodé.",
+    note: "Réponse proposée (A et B) confirmée. Orthographe corrigée (« une de ces trois moments »)."
   },
   {
     id: "w09-q18",
@@ -420,6 +437,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapos 23, 25 et 28",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée."
   },
   {
@@ -442,6 +460,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 20",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (a) confirmée."
   },
   {
@@ -466,6 +485,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 14",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (A) confirmée."
   },
   {
@@ -490,7 +510,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 11",
     status: "ok",
-    note: "Réponse proposée (D) confirmée. Ne pas confondre avec 32-58 %, la part du temps en classe passée à s'ennuyer (Goetz & Hall)."
+    nuance: "Chiffres à ne pas confondre : 25-40 % = part de la population anxieuse aux tests (Zeidner) ; 32-58 % = part du temps en classe passée à s'ennuyer (Goetz & Hall).",
+    note: "Réponse proposée (D) confirmée."
   },
   {
     id: "w09-q22",
@@ -510,6 +531,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 12 et 34",
     status: "disputed",
+    nuance: "",
     note: "Réponse proposée (a) retenue comme la plus probable, mais les expressions « activation exogène / endogène » ne figurent pas dans les cours : le cours parle d'attention exogène et endogène. Le lien avec le stress (diapo 34 : le stress modéré améliore la mémoire pour les contenus liés au contexte stressant) ne tranche pas entre les deux. À vérifier avec l'enseignante."
   },
   {
@@ -532,7 +554,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 12",
     status: "ok",
-    note: "Réponse proposée (B) confirmée, avec deux nuances. La figure compte les articles pour 10 000 publications (PsycINFO, ERIC), pas un nombre absolu. Et « relativement stable » est approximatif : la période 1976-1985 (≈ 24) est deux fois plus haute que 1966-1975 (≈ 12). Valeurs lues sur le graphique."
+    nuance: "Deux approximations dans l'option juste : la figure compte des articles pour 10 000 publications, pas un nombre absolu ; et « relativement stable » cache un doublement entre 1966-1975 (≈ 12) et 1976-1985 (≈ 24). B reste la meilleure description.",
+    note: "Réponse proposée (B) confirmée. Valeurs lues sur le graphique."
   },
   {
     id: "w09-q24",
@@ -555,7 +578,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 13",
     status: "ok",
-    note: "Réponse proposée (A et B) confirmée. Pour D, la diapo ne précise pas si les enseignants parlent de leur propre ennui ou de celui des élèves ; l'affirmation reste correcte dans les deux lectures."
+    nuance: "Deux réponses à cocher. L'ennui est courant dans le monde entier (pas surtout en Occident), avec des niveaux similaires en mathématiques, langues et sciences. Pour D, la diapo ne dit pas si les enseignants parlent de leur propre ennui ou de celui des élèves ; D reste vraie dans les deux cas.",
+    note: "Réponse proposée (A et B) confirmée."
   },
   {
     id: "w09-q25",
@@ -579,6 +603,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 25",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (B) confirmée."
   },
   {
@@ -603,7 +628,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 8",
     status: "ok",
-    note: "Réponse proposée (C) confirmée. Attention : l'émotion la plus ressentie pendant un examen est l'anxiété (27,8 %), puis la colère ; elles ne sont pas dans les options. Valeurs lues sur le graphique."
+    nuance: "« Surprise » n'est juste que parmi ces quatre options. L'émotion la plus ressentie pendant un examen est l'anxiété (≈ 27,8 %), puis la colère (≈ 15 %). Si elles apparaissent dans une autre version, la réponse change.",
+    note: "Réponse proposée (C) confirmée. Valeurs lues sur le graphique."
   },
   {
     id: "w09-q27",
@@ -627,6 +653,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions d'accomplissement (Filippa), diapo 20",
     status: "ok",
+    nuance: "Les quatre corrélations de Camacho-Morles et al. : plaisir +.27 ; colère -.35 (la plus forte) ; ennui -.25 ; frustration -.02 (proche de zéro). Relations plus fortes au secondaire qu'au primaire.",
     note: "Réponse proposée (C) confirmée."
   }
 ]);

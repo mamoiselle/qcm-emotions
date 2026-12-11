@@ -19,6 +19,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 12",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée."
   },
   {
@@ -43,6 +44,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 29",
     status: "ok",
+    nuance: "Piège : sur le schéma de la diapo 29, l'humeur positive (attention externe, exploration, flexibilité) est opposée à l'humeur NEUTRE (attention interne, exploitation, stabilité), pas à l'humeur négative. Une option qui oppose positif et négatif est donc imprécise (voir aussi w08-q10, option D).",
     note: "Réponse proposée (B) confirmée. « EP » = émotions positives (abréviation du cours), précisé dans le libellé."
   },
   {
@@ -67,6 +69,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 11-12",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (B) confirmée."
   },
   {
@@ -91,6 +94,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 32",
     status: "ok",
+    nuance: "Piège : l'attention et la répétition figurent sur le schéma, mais comme facteurs qui modulent une phase, pas comme des phases. Les trois phases : encodage, mémorisation, rappel.",
     note: "Pas de clé proposée."
   },
   {
@@ -115,6 +119,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 5 et 12",
     status: "ok",
+    nuance: "Piège de vocabulaire : le cours distingue les trois « sources » de l'attention (exogène, endogène, émotionnelle) et les trois « formes » (sélective, partagée, soutenue). La question dit « formes » pour des sources. L'attention soutenue est une forme : elle n'est jamais la réponse à une question sur les sources.",
     note: "Réponse proposée (C) confirmée. Proche de w08-q03, w08-q14 et w08-q21."
   },
   {
@@ -139,6 +144,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 12 et 15",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. « Se rapprochant de la dimension interne de l'attention endogène » est une interprétation de l'étudiant·e, pas une formule de la diapo ; l'option reste la seule exacte."
   },
   {
@@ -165,7 +171,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 5-7",
     status: "ok",
-    note: "Pas de clé proposée. « Attention divisée » est un synonyme courant d'« attention partagée » (connaissance générale), mais toutes les options qui le contiennent sont fausses pour une autre raison."
+    nuance: "Deux pièges : « émotionnelle » est une source de l'attention, pas une forme ; et le cours dit « partagée », pas « divisée » (synonyme courant, connaissance générale). Les trois formes : sélective, partagée, soutenue.",
+    note: "Pas de clé proposée."
   },
   {
     id: "w08-q08",
@@ -189,6 +196,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 32",
     status: "ok",
+    nuance: "Modulateurs à ne pas mélanger (l'émotion module les trois phases) : encodage = présentation du stimulus, attention, émotion ; mémorisation = répétitions, sommeil, émotion ; rappel = type de rappel, contexte, émotion.",
     note: "Réponse proposée (A) confirmée."
   },
   {
@@ -211,6 +219,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 27 et 29",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (A) confirmée. Même contenu que w08-q02."
   },
   {
@@ -234,6 +243,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 5, 13, 19 et 29",
     status: "disputed",
+    nuance: "",
     note: "Clé proposée par l'étudiant·e : B seulement. Mais C est fausse aussi d'après la figure de la diapo 13 (système dorsal fronto-pariétal), d'où deux réponses. D est discutable dans sa seconde moitié. Si une seule réponse est attendue, choisir B, la clé de l'auteur·e. Orthographe corrigée (« faire diminué », « est lié », « cortex cérébrale », « tant dis que »)."
   },
   {
@@ -258,7 +268,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 28",
     status: "ok",
-    note: "Pas de clé proposée. L'article est de Narine S. Yegiyan et Andrew P. Yonelinas : « Narine » est le prénom de la première autrice. Libellé conservé."
+    nuance: "Sens des effets (Yegiyan & Yonelinas) : détails centraux = hausse avec l'activation positive ET négative ; détails périphériques = hausse continue avec l'activation positive, hausse puis baisse avec l'activation négative. « Narine » est le prénom de la première autrice, pas un nom d'auteur.",
+    note: "Pas de clé proposée. Libellé conservé."
   },
   {
     id: "w08-q12",
@@ -280,6 +291,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 11",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. Orthographe corrigée (« faisceaux », « Poser », « stimulus endogène et exogènes »)."
   },
   {
@@ -304,6 +316,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 4 et 9-10",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. L'application à la classe est une déduction à partir de la définition de James et des ressources limitées ; elle n'est pas écrite sur les diapos."
   },
   {
@@ -328,6 +341,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 12",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. L'option A commençait par « Attention exogène : », retiré car il répétait le libellé. Même contenu que w08-q03."
   },
   {
@@ -350,6 +364,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 5 et 8",
     status: "disputed",
+    nuance: "",
     note: "Clé proposée par l'étudiant·e : « la saillance ». La diapo 8 ne montre que le titre de la vidéo ; la clé « attention sélective » vient de la définition du cours (focaliser sur certains éléments) et de connaissances générales sur l'effet cocktail party. À vérifier avec l'enseignante. Orthographe corrigée (« spécifique à l'environnement », « divisé »)."
   },
   {
@@ -374,6 +389,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 27 et 29",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (C) confirmée."
   },
   {
@@ -398,6 +414,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 9-10",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. Le phénomène illustré par la vidéo de la diapo 9 s'appelle couramment « cécité attentionnelle » (connaissance générale)."
   },
   {
@@ -420,6 +437,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 22-23",
     status: "ok",
+    nuance: "Contre-intuitif : pour les théories de l'appraisal, l'attention est capturée par ce qui est pertinent, quelle que soit la valence. Visage de bébé et visage de colère donnent donc des effets similaires. Le biais vers la menace (Derryberry & Reed) concerne l'anxiété : c'est une autre question.",
     note: "Réponse proposée (B) confirmée."
   },
   {
@@ -442,6 +460,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 4-6",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée."
   },
   {
@@ -466,7 +485,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 28",
     status: "ok",
-    note: "Réponse proposée (D) confirmée. C n'est vraie qu'aux niveaux élevés d'activation négative, mais D est la seule affirmation entièrement fausse."
+    nuance: "C n'est vraie qu'aux niveaux élevés d'activation négative (les détails périphériques augmentent d'abord, puis diminuent). D est la seule affirmation entièrement fausse : l'activation augmente toujours la mémoire des détails centraux.",
+    note: "Réponse proposée (D) confirmée."
   },
   {
     id: "w08-q21",
@@ -490,6 +510,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 5, 12 et 32",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (B) confirmée. Orthographe corrigée (« rester concentrer »)."
   },
   {
@@ -512,6 +533,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapo 32",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (B) confirmée. Même contenu que w08-q04."
   },
   {
@@ -536,6 +558,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Émotions, attention et mémoire (Filippa), diapos 15-16",
     status: "ok",
+    nuance: "",
     note: "Réponse proposée (amygdale et retour vers les aires sensorielles primaires) confirmée. Question ouverte à l'origine : options rédigées pour le format QCM. Le mot « primaires » n'est pas écrit sur la diapo ; la figure montre le cortex visuel (V1)."
   }
 ]);

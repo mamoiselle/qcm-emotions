@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  var VERSION = "1.5.1";
+  var VERSION = "1.6.0";
   var STORE_KEY = "qcm-emoapp-progress-v1";
   var PREF_KEY = "qcm-emoapp-prefs-v1";
   var CODE_PREFIX = "QCMEA1:";
@@ -248,7 +248,8 @@
         distractors: q.distractors || {},
         ref: q.ref || "",
         status: ["ok", "disputed", "unverified"].indexOf(q.status) >= 0 ? q.status : "ok",
-        note: q.note || ""
+        note: q.note || "",
+        nuance: typeof q.nuance === "string" ? q.nuance : null
       });
     });
     return ok;
@@ -405,6 +406,7 @@
         case "missed": return isMissed(q.id);
         case "disputed": return q.status === "disputed";
         case "unverified": return q.status === "unverified";
+        case "nuance": return !!q.nuance;
         default: return true;
       }
     });
@@ -427,9 +429,20 @@
   var LETTER_REF = /\b[A-E]\s*(et|ou|,)\s*[A-E]\b|\b(réponses?|options?|propositions?)\s+[A-E]\b/i;
   var META_OPTION = /^\s*(toutes? (les|ces) (réponses|propositions)|tout est (faux|vrai|juste)|aucune (des|de ces) (réponses|propositions)|aucune réponse)/i;
 
+  /* Lettre d'option isolée dans un texte affiché (« B est fausse », « A et C », « (D) »).
+     Ces questions gardent l'ordre du fichier, sinon la lettre ne correspondrait plus à l'option affichée. */
+  var PROSE_LETTER = /(^|[^A-Za-zÀ-ÿ'’.0-9-])[A-E](?![A-Za-zÀ-ÿ'’0-9.-])/;
+
+  function feedbackText(q) {
+    var t = [q.explanation, q.nuance || ""].concat(Object.keys(q.distractors).map(function (k) { return q.distractors[k]; }));
+    if (q.status !== "ok" || q.nuance === null) t.push(q.note);
+    return t.join(" | ");
+  }
+
   function optionOrder(q) {
     var idx = range(q.options.length);
     if (q.options.some(function (o) { return LETTER_REF.test(o); })) return idx;
+    if (PROSE_LETTER.test(feedbackText(q))) return idx;
     var meta = idx.filter(function (i) { return META_OPTION.test(q.options[i]); });
     var rest = idx.filter(function (i) { return meta.indexOf(i) < 0; });
     return shuffle(rest).concat(meta);
@@ -471,6 +484,26 @@
     return "";
   }
 
+  function nuanceBadge(q) {
+    return q.nuance ? '<span class="badge badge-nuance">Piège / nuance</span>' : "";
+  }
+
+  /* Encadré « Piège / nuance », puis note.
+     Questions relues (champ nuance présent) : la note de saisie n'apparaît que pour
+     les contestées et non vérifiées, sauf dans les fiches (withAdmin).
+     Questions pas encore relues : affichage d'avant (note toujours visible). */
+  function notesHTML(q, withAdmin) {
+    var h = "";
+    if (q.nuance) h += '<div class="status-box nuance-box">' + nuanceBadge(q) + esc(q.nuance) + "</div>";
+    if (q.status !== "ok") {
+      h += '<div class="status-box">' + statusBadge(q) + esc(q.note) + "</div>";
+    } else if (q.note) {
+      if (q.nuance === null) h += '<div class="status-box">Note : ' + esc(q.note) + "</div>";
+      else if (withAdmin) h += '<p class="admin-note">Note de saisie : ' + esc(q.note) + "</p>";
+    }
+    return h;
+  }
+
   function sourceBadge(q) {
     if (q.source === "generated") return '<span class="badge badge-generated">Question ajoutée</span>';
     if (q.source === "variant") return '<span class="badge badge-generated">Variante</span>';
@@ -502,6 +535,7 @@
     var missed = bank.filter(function (q) { return isMissed(q.id); }).length;
     var disputed = bank.filter(function (q) { return q.status === "disputed"; }).length;
     var unverified = bank.filter(function (q) { return q.status === "unverified"; }).length;
+    var nuances = bank.filter(function (q) { return !!q.nuance; }).length;
     var ratio = total ? mastered / total : 0;
     var p = state.prefs;
     var ws = weeks();
@@ -620,6 +654,7 @@
               choice("missed", "À revoir (ratées, pas encore réussies)", missed) +
               choice("disputed", "Contestées (clé discutable)", disputed) +
               choice("unverified", "Non vérifiées (hors supports)", unverified) +
+              choice("nuance", "Pièges et nuances (à approfondir)", nuances) +
             "</div>" +
             '<p class="help">Les questions à revoir et jamais vues passent en premier quand toutes ne sont pas tirées.</p>' +
           "</section>" +
@@ -774,16 +809,18 @@
       return why ? "<li><b>" + LETTERS[pos] + "</b><span>" + esc(why) + "</span></li>" : "";
     }).join("");
 
+    var nuanceBox = q.nuance ? '<div class="status-box nuance-box">' + nuanceBadge(q) + esc(q.nuance) + "</div>" : "";
     var status = "";
     if (q.status !== "ok") {
       status = '<div class="status-box">' + statusBadge(q) + esc(q.note) + "</div>";
-    } else if (q.note) {
+    } else if (q.note && q.nuance === null) {
       status = '<div class="status-box">Note : ' + esc(q.note) + "</div>";
     }
 
     return '<section class="feedback ' + (ok ? "is-ok" : "is-bad") + '" aria-live="polite">' +
       '<p class="verdict">' + verdict + "</p>" +
       "<p><b>" + (right.length > 1 ? "Réponses : " : "Réponse : ") + right.join(", ") + "</b>. " + esc(rightTexts.join(" ; ")) + "</p>" +
+      nuanceBox +
       (q.explanation ? "<h3>Explication</h3><p>" + esc(q.explanation) + "</p>" : "") +
       (dist ? "<h3>Pourquoi les autres options sont fausses</h3><ul class=\"dlist\">" + dist + "</ul>" : "") +
       figureHTML(q) +
@@ -923,7 +960,7 @@
         return why ? "<li><b>" + LETTERS[pos] + "</b><span>" + esc(why) + "</span></li>" : "";
       }).join("");
       return '<li class="' + (it.ok ? "is-ok" : "is-bad") + '">' +
-        '<div class="qmeta" style="margin:0 0 6px"><span>Question ' + (i + 1) + "</span><span>" + esc(q.topic) + "</span>" + statusBadge(q) + "</div>" +
+        '<div class="qmeta" style="margin:0 0 6px"><span>Question ' + (i + 1) + "</span><span>" + esc(q.topic) + "</span>" + statusBadge(q) + nuanceBadge(q) + "</div>" +
         '<p class="rq">' + esc(questionText(q)) + "</p>" +
         '<p class="ra"><b>Votre réponse :</b> ' + esc(mine) + "</p>" +
         (it.ok ? "" : '<p class="ra"><b>Bonne réponse :</b> ' + esc(letters(q.correct).join(" ; ")) + "</p>") +
@@ -933,7 +970,7 @@
           figureHTML(q) +
           lessonLineHTML(q) +
           '<p class="ref">Source : ' + (q.ref ? esc(q.ref) : "aucune source dans les supports du cours") + "</p>" +
-          (q.note ? '<div class="status-box">' + statusBadge(q) + esc(q.note) + "</div>" : "") +
+          notesHTML(q, false) +
         "</details></li>";
     }).join("");
 
@@ -973,7 +1010,8 @@
     var list = scope().filter(function (q) {
       if (b.lesson && q.lesson !== b.lesson) return false;
       if (b.topic && q.topic !== b.topic) return false;
-      if (b.status && q.status !== b.status) return false;
+      if (b.status === "nuance") { if (!q.nuance) return false; }
+      else if (b.status && q.status !== b.status) return false;
       if (needle) {
         var hay = (q.question + " " + q.options.join(" ") + " " + q.explanation + " " + q.topic).toLowerCase();
         if (hay.indexOf(needle) < 0) return false;
@@ -988,7 +1026,7 @@
         return why ? "<li><b>" + LETTERS[i] + "</b><span>" + esc(why) + "</span></li>" : "";
       }).join("");
       return '<li class="card">' +
-        '<div class="qmeta"><span>' + esc(q.id) + "</span><span>" + esc(q.topic) + "</span>" + statusBadge(q) + sourceBadge(q) + "</div>" +
+        '<div class="qmeta"><span>' + esc(q.id) + "</span><span>" + esc(q.topic) + "</span>" + statusBadge(q) + nuanceBadge(q) + sourceBadge(q) + "</div>" +
         '<p class="qtext">' + esc(questionText(q)) + "</p>" +
         "<ol>" + q.options.map(function (o, i) {
           var ok = q.correct.indexOf(i) >= 0;
@@ -1000,7 +1038,7 @@
           figureHTML(q) +
           lessonLineHTML(q) +
           '<p class="ref">Source : ' + (q.ref ? esc(q.ref) : "aucune source dans les supports du cours") + "</p>" +
-          (q.note ? '<div class="status-box">' + statusBadge(q) + esc(q.note) + "</div>" : "") +
+          notesHTML(q, true) +
         "</details></li>";
     }
 
@@ -1039,7 +1077,8 @@
           '<select data-action="b-status" aria-label="Statut"><option value="">Tous les statuts</option>' +
             '<option value="ok"' + (b.status === "ok" ? " selected" : "") + ">Vérifiées</option>" +
             '<option value="disputed"' + (b.status === "disputed" ? " selected" : "") + ">Contestées</option>" +
-            '<option value="unverified"' + (b.status === "unverified" ? " selected" : "") + ">Non vérifiées</option></select>" +
+            '<option value="unverified"' + (b.status === "unverified" ? " selected" : "") + ">Non vérifiées</option>" +
+            '<option value="nuance"' + (b.status === "nuance" ? " selected" : "") + ">Pièges / nuances</option></select>" +
         "</div>" +
         (cards || '<p class="empty">Aucune question ne correspond. Modifiez la recherche ou les filtres.</p>') +
         '<footer class="footer"><span>Version ' + VERSION + "</span><span>Les lettres suivent l'ordre du fichier ; en session, l'ordre des options est mélangé.</span></footer>" +

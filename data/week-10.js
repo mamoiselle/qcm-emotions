@@ -20,6 +20,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "",
     status: "unverified",
+    nuance: "",
     note: "Concept absent du cours (diapos et transcription du 30/11). Clé proposée gardée : A et C correspondent au biais d'optimisme (connaissance générale). Risque de confusion avec le « biais de positivité » du cours (diapo 13)."
   },
   {
@@ -42,6 +43,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 6",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -66,6 +68,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 6 et 12 ; transcription du 30/11 (16:42-16:43)",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -88,6 +91,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 12-13",
     status: "ok",
+    nuance: "",
     note: "« (Vrai) » retiré de l'option C. « prédictivités » corrigé en « prédiction » dans l'option B."
   },
   {
@@ -110,7 +114,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 13 ; transcription du 30/11 (16:45, 16:47-16:48)",
     status: "ok",
-    note: "Nuance : l'asymétrie porte sur les erreurs de prédiction positives (mieux qu'attendu), pas sur les résultats positifs en soi."
+    nuance: "« Positif » veut dire ici meilleur qu'attendu (PE > 0), pas positif dans l'absolu. Exemple : ne pas recevoir un choc électrique attendu est une erreur de prédiction positive.",
+    note: ""
   },
   {
     id: "w10-q06",
@@ -132,6 +137,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 22-23",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -156,7 +162,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 22-24",
     status: "ok",
-    note: "Pas de clé proposée. Question à l'origine en puces, lettres A à D attribuées dans l'ordre. La note de l'étudiant pensait que C était aussi fausse : ce n'est pas le cas (voir explication). Nuance sur B : la diapo 15 dit « optimal », pas « tend à être plus fort »."
+    nuance: "Doute fréquent sur C : elle est juste, car elle ne définit pas l'erreur de prédiction, elle compare deux influences sur le bonheur. Nuance sur B : la diapo 15 dit que le biais de positivité est « optimal » quand les récompenses sont rares, pas qu'il « tend à être plus fort » ; les données chez la souris vont dans le même sens. D est la seule fausse.",
+    note: "Pas de clé proposée. Question à l'origine en puces, lettres A à D attribuées dans l'ordre. La note de l'étudiant pensait que C était aussi fausse."
   },
   {
     id: "w10-q08",
@@ -180,6 +187,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 10-11 ; transcription du 30/11 (16:36-16:37)",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. Question à l'origine en puces, lettres A à D attribuées dans l'ordre."
   },
   {
@@ -206,7 +214,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 17-19 ; transcription du 30/11 (17:00-17:04)",
     status: "ok",
-    note: "Piège possible : ne pas confondre la valence de la question et la valence de l'IPE. Pour la valence de la question, seule la différence positive > neutre est significative ; pas de différence positive vs négative (diapo 18 b, transcription 17:01-17:02)."
+    nuance: "Ne pas confondre la valence de la question et la valence de l'IPE. Valence de la question : seule la différence positive > neutre est significative, pas de différence positive vs négative (diapo 18 b, transcription 17:01-17:02). Valence de l'IPE : le rappel augmente avec l'IPE (diapo 19 a).",
+    note: ""
   },
   {
     id: "w10-q10",
@@ -228,6 +237,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 26",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -252,7 +262,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 21 ; transcription du 30/11 (17:06-17:10)",
     status: "ok",
-    note: "Le professeur précise qu'il ne faut pas apprendre le schéma par cœur, seulement ces liens."
+    nuance: "Question sur la surprise : nouveauté et écart par rapport aux attentes (D). Question sur la valence de l'erreur (mieux ou pire qu'attendu) : agrément intrinsèque et compatibilité avec les buts (A). Le professeur précise qu'il ne faut pas apprendre le schéma par cœur, seulement ces liens.",
+    note: ""
   },
   {
     id: "w10-q12",
@@ -276,6 +287,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 6, 10-11 ; transcription du 30/11 (16:36)",
     status: "ok",
+    nuance: "",
     note: "La question dit « affirmations » au pluriel, mais une seule est incorrecte."
   },
   {
@@ -300,6 +312,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 14-15 ; transcription du 30/11 (16:51-16:55)",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -324,6 +337,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 11 ; transcription du 30/11 (16:38-16:41)",
     status: "ok",
+    nuance: "B est tentante mais n'est pas dans le cours : le problème montré n'est pas un apprentissage « à court terme », c'est l'instabilité. Avec un α élevé, la valeur monte vite et chute vite dès qu'une récompense manque.",
     note: "Formulation « prédiction d'erreur » gardée telle quelle : le terme du cours est « erreur de prédiction »."
   },
   {
@@ -348,6 +362,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 6 et 10",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -372,6 +387,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 13 et 26",
     status: "ok",
+    nuance: "Trois notions proches à séparer : erreur de prédiction positive (A) ; biais de positivité, ou asymétrie d'apprentissage (C) ; vision positive de l'erreur à l'école (D).",
     note: ""
   },
   {
@@ -394,7 +410,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 27",
     status: "ok",
-    note: "Pas de clé proposée. C se défend en partie : une RPE positive augmente le bonheur et une RPE négative le diminue (transcription 17:25). Mais la conclusion du cours dit exactement A."
+    nuance: "C se défend en partie : une RPE positive augmente le bonheur et une RPE négative le diminue (transcription 17:25). Mais la conclusion du cours dit mot pour mot « l'apprentissage et la mémoire ».",
+    note: "Pas de clé proposée."
   },
   {
     id: "w10-q18",
@@ -420,6 +437,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 14 ; transcription du 30/11 (16:46-16:50)",
     status: "ok",
+    nuance: "Seule exception présentée : le choix forcé (Chambon et al., 2020). Quand on ne choisit pas soi-même l'action, l'asymétrie disparaît. Ce cas peut apparaître dans une version reformulée.",
     note: "Orthographe : « on montré » corrigé en « ont montré »."
   },
   {
@@ -442,6 +460,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 9 ; transcription du 30/11 (16:33-16:34)",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -466,6 +485,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 22-24",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée."
   },
   {
@@ -490,6 +510,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 26-27",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -512,6 +533,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 13 et 19 ; transcription du 30/11 (17:03)",
     status: "ok",
-    note: "« Améliore » et « renforce » accordés au pluriel. Nuance : sur le graphique groupé (diapo 19 b), IPE positive (≈ 0,76) et nulle (≈ 0,75) sont presque égales, et ce regroupement n'a pas été testé statistiquement (transcription 17:04). L'effet repose sur la courbe continue (diapo 19 a)."
+    nuance: "La preuve vient de la courbe continue (diapo 19 a). Sur le graphique groupé (diapo 19 b), IPE positive (≈ 0,76) et nulle (≈ 0,75) sont presque égales, et ce regroupement n'a pas été testé statistiquement (transcription 17:04).",
+    note: "« Améliore » et « renforce » accordés au pluriel."
   }
 ]);

@@ -673,3 +673,9 @@ details[open] > summary { margin-bottom: 6px; }
 .exam-tabs button small { display: block; color: var(--muted); font-size: 0.8rem; margin-top: 2px; }
 .exam-tabs button[aria-selected="true"] { background: var(--surface); border-color: var(--ink); }
 .exam-tabs button:hover:not([aria-selected="true"]) { border-color: var(--ink); }
+
+/* ---------- Pièges et nuances (v1.6.0) ---------- */
+.badge-nuance { background: #000000; color: #ffffff; }
+.nuance-box { background: #ffffff; border: 1px solid #000000; }
+.nuance-box .badge { margin-right: 6px; }
+.admin-note { font-size: 0.8rem; color: var(--muted); margin-top: 10px; }

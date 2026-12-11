@@ -21,6 +21,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 6 et 13",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. Question à l'origine en puces, lettres A à D attribuées dans l'ordre."
   },
   {
@@ -45,6 +46,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 6 et 10",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. Question à l'origine en puces, lettres A à D attribuées dans l'ordre. Orthographe corrigée (optimale, maximale, obtenu, récompense, choisie)."
   },
   {
@@ -68,6 +70,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 6 et 10",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. Deux réponses justes (A et C). Question à l'origine en puces. Orthographe corrigée dans la question (« Suite aux erreurs de prédiction »)."
   },
   {
@@ -92,6 +95,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapo 11 ; transcription du 30/11 (16:36)",
     status: "ok",
+    nuance: "D se discute : dans le modèle de Rescorla-Wagner de base, α est un paramètre constant pour un agent. Mais le cours montre qu'un même individu a des taux différents selon la valence de l'erreur (α+, α-) et selon l'environnement (stable ou volatil). A est la définition du cours, donc la meilleure réponse.",
     note: "Pas de clé proposée. Question à l'origine en puces, lettres A à D attribuées dans l'ordre. Orthographe corrigée."
   },
   {
@@ -116,6 +120,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Erreurs de prédiction (Stussi), diapos 22-24",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. Question à l'origine en puces, lettres A à D attribuées dans l'ordre. Orthographe corrigée."
   },
   {
@@ -138,7 +143,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapos 32 et 39",
     status: "ok",
-    note: "Nuance : la diapo 32 compare surtout la musique et le bruit blanc selon la valence des images. La dépendance au « type de musique » (avec ou sans paroles) est sur la diapo 39."
+    nuance: "« Type de musique » vient de la diapo 39 (avec ou sans paroles). La diapo 32 (Justel) montre surtout que l'effet dépend de la valence des images et qu'il est plus fort chez les musiciens : le bruit blanc améliore le rappel des images positives, la musique stimulante celui des images négatives.",
+    note: ""
   },
   {
     id: "w11-q07",
@@ -160,6 +166,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 27",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée. Question à l'origine en puces, lettres A à C attribuées dans l'ordre."
   },
   {
@@ -184,6 +191,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 9",
     status: "disputed",
+    nuance: "",
     note: "Réponse la plus probable : A, C et D, les trois catégories de la diapo 9 (clé proposée confirmée sur ce point). B et E peuvent se défendre hors du cours : la dilatation des pupilles est une mesure physiologique classique et les hormones changent avec les émotions. Si une version de l'examen n'a qu'une seule bonne réponse, choisir celle qui reprend les trois catégories de la diapo."
   },
   {
@@ -208,7 +216,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapos 14-16, 29-30, 32, 35",
     status: "ok",
-    note: "Petites imprécisions de références dans les options, sans effet sur la clé : l'article de Sievers a été soumis en 2012 (diapo 14) ; la musique préférée (diapo 30) est l'étude de Sarasso et al., Mendes et al. (2021) étant la revue de la diapo 29."
+    nuance: "Attention aux références : Mendes et al. (2021) = revue de 19 études sur musique et attention (diapo 29) ; Sarasso et al. = musique préférée et attention externe (diapo 30) ; Justel = mémoire émotionnelle (diapo 32) ; Koelsch = N400 (diapo 35) ; Sievers = musique et mouvement universels (diapos 14-16).",
+    note: "Petites imprécisions de références dans les options, sans effet sur la clé : l'article de Sievers a été soumis en 2012 (diapo 14) ; la musique préférée (diapo 30) est l'étude de Sarasso et al."
   },
   {
     id: "w11-q10",
@@ -234,6 +243,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 9",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -258,6 +268,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapos 33 et 35",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -280,6 +291,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapos 29-30",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -302,6 +314,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 36",
     status: "ok",
+    nuance: "Trois effets à distinguer : effet Mozart = temporaire, juste après l'écoute (diapo 27) ; transfert = entraînement sur plusieurs semaines qui profite à une compétence non musicale (diapo 36) ; amorçage = un stimulus influence la réponse au suivant (diapo 33).",
     note: ""
   },
   {
@@ -324,6 +337,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 24",
     status: "ok",
+    nuance: "",
     note: "Lien avec la séance 10 : la confirmation ou la violation des prédictions musicales renvoie aux erreurs de prédiction."
   },
   {
@@ -348,6 +362,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 6",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -372,6 +387,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 7",
     status: "ok",
+    nuance: "",
     note: "Pas de clé proposée."
   },
   {
@@ -394,6 +410,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapos 18-19",
     status: "ok",
+    nuance: "",
     note: ""
   },
   {
@@ -416,6 +433,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 39",
     status: "ok",
+    nuance: "La diapo dit deux choses qui semblent contradictoires : effet généralement négatif sur la mémoire et le langage, mais aucun effet dans la plupart des autres domaines. Détails qui peuvent tomber : plus négatif avec paroles, un effet positif isolé pour l'instrumental, négatif pour les tâches difficiles et chez les introvertis.",
     note: "Orthographe corrigée (« les performances cognitives », « tâches difficiles »)."
   },
   {
@@ -440,7 +458,8 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapos 23 et 27",
     status: "ok",
-    note: "Pas de clé proposée. Question corrigée : « en lien avec le plaisir » remplacé par « en lien avec la musique » (faute évidente) ; « gestuelle » et « noyaux » corrigés. Attention à C, qui est à moitié juste (noyau accumbens)."
+    nuance: "C est à moitié juste : le noyau accumbens est dans le cours (diapo 23), l'ocytocine non. D est entièrement juste (striatum ventral et dopamine).",
+    note: "Pas de clé proposée. Question corrigée : « en lien avec le plaisir » remplacé par « en lien avec la musique » (faute évidente) ; « gestuelle » et « noyaux » corrigés."
   },
   {
     id: "w11-q20",
@@ -464,6 +483,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapo 30",
     status: "ok",
+    nuance: "L'étude sur la musique préférée est de Sarasso et al. (diapo 30), pas de Mendes et al. Mécanisme à retenir : MMN plus grande (meilleur apprentissage perceptuel) et détection du battement cardiaque moins précise (attention déplacée de soi vers l'extérieur).",
     note: ""
   },
   {
@@ -488,6 +508,7 @@ window.QCM_BANK = (window.QCM_BANK || []).concat([
     },
     ref: "Musique, émotions, apprentissages (Filippa), diapos 33-35",
     status: "ok",
+    nuance: "",
     note: ""
   }
 ]);
